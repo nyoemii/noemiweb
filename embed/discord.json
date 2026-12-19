@@ -1,0 +1,62 @@
+{
+  "component": {
+    "type": 17,
+    "spoiler": false,
+    "accent_color": 11888039,
+    "components": [
+      {
+        "type": 9,
+        "components": [
+          {
+            "type": 10,
+            "content": "this is my little internet corner. \n\nhave fun :3"
+          }
+        ],
+        "accessory": {
+          "type": 11,
+          "description": "profile picture",
+          "media": {
+            "url": "https://nyoemii.dev/media/img/pfp.jpg"
+          }
+        }
+      },
+      {
+        "type": 14,
+        "divider": true,
+        "spacing": 1
+      },
+      {
+        "type": 1,
+        "components": [
+          {
+            "type": 2,
+            "style": 5,
+            "url": "https://nyoemii.dev",
+            "label": "main page"
+          },
+          {
+            "type": 2,
+            "style": 5,
+            "url": "https://nyoemii.dev/portfolio.html",
+            "label": "projects"
+          },
+          {
+            "type": 2,
+            "style": 5,
+            "url": "https://nyoemii.dev/aboutme.html",
+            "label": "about"
+          }
+        ]
+      },
+      {
+        "type": 14,
+        "divider": true,
+        "spacing": 1
+      },
+      {
+        "type": 10,
+        "content": "-# made with love or something similar <3"
+      }
+    ]
+  }
+}
