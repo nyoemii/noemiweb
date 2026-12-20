@@ -45,6 +45,12 @@
             "style": 5,
             "url": "https://nyoemii.dev/aboutme.html",
             "label": "about"
+          },
+          {
+            "type": 2,
+            "style": 5,
+            "url": "https://floretmod.ing",
+            "label": "alternative page"
           }
         ]
       },
@@ -55,7 +61,7 @@
       },
       {
         "type": 10,
-        "content": "-# made with love or something similar <3"
+        "content": "-# I love my Miss <3"
       }
     ]
   }
